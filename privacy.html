@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100e">
+  <meta name="description" content="了解电波表离线对时工具如何存储手表档案、使用联网校时，以及如何导出和删除资料。">
+  <meta property="og:title" content="隐私政策 · 电波表离线对时工具">
+  <meta property="og:description" content="了解手表档案、联网校时、设备权限和数据删除方式。">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/app-icon.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>隐私政策 · 电波表离线对时工具</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html"><img src="./assets/app-icon.png" alt="" width="38" height="38"><span>电波表离线对时工具</span></a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./index.html#standards">支持制式</a>
+        <a href="./index.html#guide">使用指南</a>
+        <a class="nav-support" href="./support.html">技术支持</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="document">
+    <div class="document-heading">
+      <div class="container">
+        <h1>隐私政策</h1>
+        <p>电波表离线对时工具 · 生效日期 <time datetime="2026-11-05">2026 年 11 月 5 日</time></p>
+      </div>
+    </div>
+    <div class="paper document-body">
+      <div class="container document-layout">
+        <nav class="document-nav" aria-label="本页目录">
+          <a href="#local-data">本机资料</a>
+          <a href="#device-permissions">设备与权限</a>
+          <a href="#network-time">联网校时</a>
+          <a href="#sharing">文件与反馈</a>
+          <a href="#photos">相册与长截图</a>
+          <a href="#retention">保留与删除</a>
+          <a href="#third-parties">第三方和未成年人</a>
+          <a href="#contact">更新与联系</a>
+        </nav>
+        <div class="document-content">
+          <section id="local-data">
+            <h2>本机资料</h2>
+            <p>本政策适用于电波表离线对时工具（应用内也称「收波台 Tickwave」）。手表档案、备注、对时记录、核对结果和设置保存在设备上，用于管理手表、记住有效方案和回看历史。应用的网页版使用当前浏览器的本地存储。</p>
+            <p>使用应用无需注册。开发者不会建立个人云端档案或自动同步你的资料。请避免在昵称、备注或反馈中填写与使用无关的敏感信息。</p>
+          </section>
+          <section id="device-permissions">
+            <h2>设备与权限</h2>
+            <p>发波前，应用会在设备上读取型号、系统与应用版本、媒体音量、音频输出路径、音频采样率、电量与温度。应用借此检查设备是否适合播放，并在低电量或过热时进行保护。部分发波参数会随记录保存在本机。</p>
+            <p>发波使用系统音频播放和唤醒能力维持播放与屏幕显示。应用不会录音，也不会申请相机、通讯录、定位或广告追踪权限。接收城市和时区由你手动选择。</p>
+          </section>
+          <section id="network-time">
+            <h2>联网校时</h2>
+            <p>在支持联网校时的平台，「联网时自动校准」默认开启。自动或手动校准时，应用会向阿里云（<code>ntp.aliyun.com</code>）、Cloudflare（<code>time.cloudflare.com</code>）和 Google（<code>time.google.com</code>）发送 NTP 校时请求。</p>
+            <p>请求包含校时需要的时间戳。服务方会收到网络通信所需的 IP 地址和请求时间，并按各自规则处理网络日志。应用不会随请求发送手表档案、备注或对时记录。</p>
+            <p>你可以关闭自动校准，并使用设备系统时间离线操作。发波、档案与记录功能仍可使用。</p>
+          </section>
+          <section id="sharing">
+            <h2>文件与反馈</h2>
+            <p>应用只在你主动导入时读取所选的备份文件。完整备份包括档案、备注、对时记录和设置，原始恢复文件可能还包括恢复前或较早的资料。CSV 文件包含你导出的对时记录。</p>
+            <p>你可以在应用内整理反馈。勾选附带诊断后，文件会包含设备和音频状态、时间来源，以及最近 5 次发波的参数与结果。诊断部分省去手表昵称和备注。分享前可以预览，也可以取消勾选。</p>
+            <p>由你通过系统界面决定文件的保存位置和接收方。应用不会自动上传文件。外部应用或云服务收到资料后，按该服务的规则处理。</p>
+          </section>
+          <section id="photos">
+            <h2>相册与长截图</h2>
+            <p>在提供完整页面截图功能的 iOS 版本中，主动截屏时可另存当前页面的长图。首次保存会请求「仅添加照片」权限。应用只添加新截图，不读取你已有的照片。拒绝权限仍可使用档案和发波功能。</p>
+            <p>长图可能包含当前页面的档案、备注或历史记录。你可以在系统设置中撤销权限，在相册中删除图片，并自行选择是否分享。普通系统截图由操作系统管理。</p>
+          </section>
+          <section id="retention">
+            <h2>保留与删除</h2>
+            <p>资料会保存在本机，直到你删除相应内容或清除应用数据。应用可能保留本地备份和恢复前副本。要移除应用的全部本机副本，可通过系统删除应用及其数据。使用应用的网页版时，可清除该站点在浏览器中的数据。</p>
+            <p>已导出的文件、相册截图和系统或云服务备份需在各自位置单独删除。系统可能按你的备份设置保留应用数据。开发者没有用于恢复这些资料的云端副本。</p>
+            <p>应用使用设备本地存储和系统文件访问机制。应用未对本机文件和导出备份额外加密。请妥善管理设备权限与分享范围。</p>
+          </section>
+          <section id="third-parties">
+            <h2>第三方和未成年人</h2>
+            <p>应用不接入广告、行为统计或跨应用追踪服务，也不出售个人信息。时间服务器以及你主动使用的系统文件、分享和相册服务，按前文所述方式工作。</p>
+            <p>未成年人使用时，可请监护人协助管理备注、反馈和备份的分享，并避免在可分享内容中填写身份或联系方式等敏感信息。</p>
+          </section>
+          <section id="contact">
+            <h2>更新与联系</h2>
+            <p>数据处理方式发生变化时，会更新本页及生效日期。若引入新的用途或权限，还会在相关功能中说明。</p>
+            <p>如需查阅、更正或删除你主动发给开发者的信息，或有任何隐私问题，请联系 <a href="mailto:laoxubulao2026@163.com">laoxubulao2026@163.com</a>。你主动发送邮件时，开发者和邮件服务方会收到你的地址和邮件内容。开发者仅在答复和处理请求所需期间使用、保留这些信息，不用于广告营销。</p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="./index.html"><img src="./assets/app-icon.png" alt="" width="32" height="32"><span>电波表离线对时工具</span></a>
+      <nav aria-label="页脚导航"><a href="./support.html">技术支持</a><a href="./privacy.html" aria-current="page">隐私政策</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100e">
+  <meta name="description" content="用设备扬声器辅助兼容电波表手动收波。支持 BPC、JJY40、JJY60、WWVB、MSF、DCF77，发波和手表档案均可离线使用。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="电波表离线对时工具">
+  <meta property="og:description" content="用设备扬声器辅助兼容电波表手动收波。六种授时制式，手表档案和结果留在本机。">
+  <meta property="og:image" content="./assets/site-preview.jpg">
+  <link rel="icon" href="./assets/app-icon.png" type="image/png">
+  <link rel="preload" href="./assets/noto-serif-sc.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./scripts.js" defer></script>
+  <title>电波表离线对时工具</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./assets/app-icon.png" alt="" width="38" height="38">
+        <span>电波表离线对时工具</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#standards">支持制式</a>
+        <a href="#guide">使用指南</a>
+        <a class="nav-support" href="./support.html">技术支持</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="./assets/watch-hero.webp" alt="" width="1536" height="1024" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">没收到电波？<br><span>用手机辅助对时</span></h1>
+          <p>让手机扬声器播放授时音频，辅助兼容的电波表手动收波。选好制式和时区，摆好手表，就能离线尝试对时。</p>
+          <div class="actions">
+            <a class="button button-primary" href="#guide">查看使用指南</a>
+            <a class="button button-outline" href="#standards">查看支持制式</a>
+          </div>
+          <p class="availability">适配 iPhone 与 iPad · 无需注册</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="standards" id="standards" aria-labelledby="standards-title">
+      <div class="container">
+        <div class="section-heading split-heading">
+          <h2 id="standards-title">六种授时制式</h2>
+          <p>按手表说明书选择制式，再确认接收城市和你想显示的时间。</p>
+        </div>
+        <dl class="standards-list">
+          <div><dt>BPC</dt><dd>中国 · 商丘</dd><dd class="frequency">68.5 kHz</dd></div>
+          <div><dt>JJY40</dt><dd>日本 · 福岛</dd><dd class="frequency">40 kHz</dd></div>
+          <div><dt>JJY60</dt><dd>日本 · 九州</dd><dd class="frequency">60 kHz</dd></div>
+          <div><dt>WWVB</dt><dd>美国 · 科林斯堡</dd><dd class="frequency">60 kHz</dd></div>
+          <div><dt>MSF</dt><dd>英国 · 安索恩</dd><dd class="frequency">60 kHz</dd></div>
+          <div><dt>DCF77</dt><dd>德国 · 美因弗林根</dd><dd class="frequency">77.5 kHz</dd></div>
+        </dl>
+        <p class="section-note">频率为对应授时台的标称频率。手表需支持所选制式和手动收波。</p>
+      </div>
+    </section>
+
+    <section class="tour paper" id="features" aria-labelledby="tour-title">
+      <div class="container tour-layout" data-gallery>
+        <div class="tour-copy">
+          <h2 id="tour-title">为每块表，<br>找到合适的对时方式</h2>
+          <p>按型号搜索离线资料库，记住对这块表有效的设置。下次再对时，可以直接用这块表的档案开始。</p>
+          <div class="gallery-tabs" data-gallery-tabs aria-label="应用界面">
+            <button type="button" id="tab-workbench" aria-controls="screen-workbench">对时工作台</button>
+            <button type="button" id="tab-waveform" aria-controls="screen-waveform">发波进度</button>
+            <button type="button" id="tab-watches" aria-controls="screen-watches">手表档案</button>
+            <button type="button" id="tab-records" aria-controls="screen-records">历史记录</button>
+          </div>
+        </div>
+        <div class="gallery-stage">
+          <figure class="gallery-panel" id="screen-workbench">
+            <img src="./assets/workbench.webp" width="720" height="1564" loading="lazy" alt="对时工作台，显示六种制式、发送时区设置和开始发波按钮">
+            <figcaption>在一处调整制式、发送时区、档位和时长。</figcaption>
+          </figure>
+          <figure class="gallery-panel" id="screen-waveform">
+            <img src="./assets/waveform.webp" width="720" height="1564" loading="lazy" alt="正在发波的界面，显示时间码、已发送帧数和停止发波按钮">
+            <figcaption>播放进度与时间码实时显示，收波结果由你核对。</figcaption>
+          </figure>
+          <figure class="gallery-panel" id="screen-watches">
+            <img src="./assets/watches.webp" width="720" height="1564" loading="lazy" alt="手表档案页面，显示示例表款、制式与开始对时入口">
+            <figcaption>把制式、接收城市、天线方向和摆放备注留给下一次。</figcaption>
+          </figure>
+          <figure class="gallery-panel" id="screen-records">
+            <img src="./assets/records.webp" width="720" height="1564" loading="lazy" alt="对时记录页面，显示示例历史、筛选条件和导出按钮">
+            <figcaption>按手表或结果回看记录，支持导出 CSV。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide" id="guide" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-heading split-heading">
+          <h2 id="guide-title">怎样给手表对时</h2>
+          <p>先翻一下手表说明书，找到手动收波的操作和天线位置。</p>
+        </div>
+        <ol class="steps">
+          <li><h3>选制式和时间</h3><p>在应用里选手表支持的制式。确认手表的接收城市，并选好要显示的发送时区。</p></li>
+          <li><h3>摆好手表再发波</h3><p>让手表进入手动收波模式，把天线一侧靠近设备扬声器。确认音量和输出路径，再开始发波。</p></li>
+          <li><h3>看表盘确认结果</h3><p>让设备和手表保持静止。结束后查看手表的收波指示和表盘时间，并把结果记下来。</p></li>
+        </ol>
+        <p class="section-note">接收效果取决于表款、扬声器、摆放距离和周围环境，请以手表显示的结果为准。</p>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div>
+          <h2 id="faq-title">常见问题</h2>
+          <p>需要排查具体表款？查看 <a href="./support.html">技术支持</a>。</p>
+        </div>
+        <div class="questions">
+          <details>
+            <summary>离线时也能对时吗？</summary>
+            <p>可以使用设备时间离线发波，也能查阅型号库、管理档案和查看记录。设备联网时，应用可向时间服务器校准时间。你可以在设置中关闭自动校准。</p>
+          </details>
+          <details>
+            <summary>为什么发波结束后，手表还是没对上？</summary>
+            <p>请确认制式与接收城市，再检查手表是否处于手动收波模式、音频是否从本机扬声器输出，以及天线一侧是否靠近扬声器。换个安静、远离电器和金属台面的位置再试。</p>
+          </details>
+          <details>
+            <summary>手表档案和记录保存在哪里？</summary>
+            <p>档案、记录与设置保存在设备本机。换设备前，可以在应用内导出完整备份，之后将备份文件导入新设备。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="./index.html"><img src="./assets/app-icon.png" alt="" width="32" height="32"><span>电波表离线对时工具</span></a>
+      <nav aria-label="页脚导航"><a href="./support.html">技术支持</a><a href="./privacy.html">隐私政策</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
